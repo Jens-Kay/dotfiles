@@ -60,3 +60,6 @@
 
 [init]
   defaultBranch = master
+[user]
+	email = jency.a.pro@gmail.com
+	name = Jency Arounaguiry
